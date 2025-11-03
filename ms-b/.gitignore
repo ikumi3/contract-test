@@ -1,5 +1,4 @@
 node_modules/
-pacts/
 logs/
 *.log
 .DS_Store
